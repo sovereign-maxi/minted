@@ -33,8 +33,8 @@ Two Phoenix endpoints, each intended for a dedicated Tor hidden service:
 
 ## Prerequisites
 
-- Elixir 1.19 / OTP 27 (see `.tool-versions`)
-- Rust (stable) for the Cashew NIF
+- Elixir 1.20.4 / OTP 28.5 (see `.tool-versions`)
+- Rust 1.94.1 for the Cashew NIF
 - [Phoenixd](https://phoenix-server.xyz/) — Lightning gateway
 - Tor — required for production
 
