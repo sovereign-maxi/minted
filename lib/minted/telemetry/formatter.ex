@@ -62,6 +62,10 @@ defmodule Minted.Telemetry.Formatter do
   @spec sensitive_keys() :: MapSet.t()
   def sensitive_keys, do: @sensitive_keys
 
+  @doc "Returns whether a key contains sensitive data."
+  @spec sensitive_key?(term()) :: boolean()
+  def sensitive_key?(key), do: MapSet.member?(@sensitive_keys, key)
+
   # --- Private ---
 
   defp redact_value(value) when is_map(value) do

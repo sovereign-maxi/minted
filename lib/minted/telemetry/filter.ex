@@ -17,7 +17,7 @@ defmodule Minted.Telemetry.Filter do
   def filter(%{meta: meta} = event, _extra) do
     safe_meta =
       Map.new(meta, fn {k, v} ->
-        if is_atom(k) and MapSet.member?(Formatter.sensitive_keys(), k) do
+        if is_atom(k) and Formatter.sensitive_key?(k) do
           {k, "[REDACTED]"}
         else
           {k, v}
